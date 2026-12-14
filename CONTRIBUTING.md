@@ -14,7 +14,7 @@ Newton follows the open source software best practice policies of the Linux Foun
 
 ## License
 
-Newton is licensed under the [Apache License, version 2.0](LICENSE.md) license. Contributions to Newton should be compatible with that standard license. Newton documentation will be received and made available under the Creative Commons Attribution 4.0 International License.
+Newton is licensed under the [Apache License, version 2.0](LICENSE.md) license. Contributions to Newton should be compatible with that standard license. Newton documentation will be received and made available under the Creative Commons Attribution 4.0 International License. Each repository in the Newton organization on Hugging Face states its license in its repository card. The default license for datasets is the Creative Commons Attribution 4.0 International License.
 
 ## Contributor License Agreements
 
@@ -35,6 +35,20 @@ There is no Newton-maintained list of eligible companies. Your organization must
 After the CCLA is signed, your organization's CLA Manager must add you to its approved contributor list, and you must acknowledge your association with the organization. Newton maintainers cannot sign a CCLA or authorize employees on behalf of a contributing organization.
 
 The Newton CLAs are the standard forms used by Linux Foundation projects and [recommended by the ASWF TAC](https://tac.aswf.io/process/contributing.html#contributor-license-agreement-cla). The Newton ICLA and CCLA are available in the [legal subfolder](legal).
+
+## Developer Certificate of Origin for Hugging Face Repositories
+
+Newton hosts datasets in the [newton-physics organization on Hugging Face](https://huggingface.co/newton-physics). The EasyCLA check does not run on Hugging Face. Contributions to these repositories therefore use the [Developer Certificate of Origin](https://developercertificate.org/) (DCO) instead of a CLA.
+
+Every commit must be signed off. That is, every commit message must include a "`Signed-off-by`" line (generated, for example, with "`git commit --signoff`"), indicating that you agree to the DCO: you created the contribution or otherwise have the right to submit it, and you submit it under the license of the repository.
+
+    Signed-off-by: Your Name <your@email.com>
+
+If you upload files through the Hugging Face web interface or the `huggingface_hub` library, add this line to the commit description.
+
+Pull requests with commits that are not signed off will not be merged.
+
+This section applies only to repositories in the Newton organization on Hugging Face. Contributions to Newton repositories on GitHub require a CLA as described above.
 
 # Project Roles
 
